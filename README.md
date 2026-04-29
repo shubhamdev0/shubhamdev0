@@ -1,16 +1,109 @@
-## Hi there 👋
+# 🧠 Shubham Gautam
 
-<!--
-**shubhamdev0/shubhamdev0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Product Engineer | LLM Systems | Agents | Memory Infrastructure**
 
-Here are some ideas to get you started:
+Building **Memgraph AI** — the decision-memory layer that makes AI systems reliable, traceable, and auditable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I Do
+
+I build **production AI systems** — not demos.
+
+Focused on:
+- 🧠 Agent systems (LangGraph, tool orchestration)
+- 🔗 Memory infrastructure (events → beliefs → decisions)
+- ⚡ LLM applications (real-world reliability)
+- 🔌 MCP (Model Context Protocol)
+- 📊 Evaluation, debugging, and system correctness
+
+---
+
+## 🧩 What I'm Building
+
+### 🧠 Memgraph AI — Decision Memory for AI Agents
+
+> Today’s AI can generate answers.  
+> Memgraph AI makes it accountable for them.
+
+Memgraph AI turns every AI response into a **decision with memory**:
+
+Events → Episodes → Beliefs → Decisions
+
+
+It enables:
+- 🔍 Traceability (why did the AI answer this?)  
+- 📊 Confidence & calibration  
+- ⚖️ Auditability (full reasoning chain)  
+- 🔁 Learning from past decisions  
+
+👉 Repo: https://github.com/shubhamdev0/memgraph-sdk  
+👉 Website: https://memgraph.ai  
+
+---
+
+## 🧠 Why I'm Building This
+
+AI systems today are powerful but **unreliable in production**.
+
+They:
+- forget context  
+- repeat mistakes  
+- can’t explain decisions  
+- can’t be audited  
+
+I’m building Memgraph AI to fix this — by adding **memory, reasoning, and accountability** as a core layer.
+
+---
+
+## ⚙️ Tech Stack
+
+**AI / LLM**
+- OpenAI, Anthropic  
+- LangGraph, LangChain  
+- RAG, Agents, MCP  
+
+**Backend**
+- Python, FastAPI  
+- PostgreSQL, pgvector  
+
+**Frontend**
+- Next.js, React, TypeScript  
+
+**Infra**
+- AWS, Docker, CI/CD  
+
+---
+
+## 📈 What I’ve Built
+
+- AI systems serving **68M+ users**
+- Production AI agents with **tool calling + orchestration**
+- Memory architecture for **persistent reasoning**
+- Full-stack AI products from **0 → production**
+
+---
+
+## 🧠 Engineering Philosophy
+
+- Ship > overthink  
+- Systems > wrappers  
+- Reliability > hype  
+- Evaluation > vibes  
+- Memory is the missing layer  
+
+---
+
+## 🤝 Let’s Connect
+
+- 📧 Email: shubhamgautamwork@gmail.com
+- 💼 LinkedIn: https://linkedin.com/in/shubham-gautam-01  
+- 🌐 Website: https://memgraph.ai  
+
+---
+
+## ⚡ Fun Fact
+
+Most AI systems forget everything.
+
+I build ones that don’t.
